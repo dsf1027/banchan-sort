@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#dfeef3">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>엄마 냉장고 반찬통 정리</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <header class="top">
+      <div class="lv"><b id="lvNum">1</b><span id="lvName">자취방 냉장고</span></div>
+      <div class="stats"><span>이동 <b id="moves">0</b></span><button id="btnSound" class="mini" aria-label="소리">🔊</button></div>
+    </header>
+
+    <div class="mom" id="mom"><div class="face">👩</div><p id="nag">냉장고 정리 좀 해라!</p></div>
+
+    <section class="fridge" id="fridge">
+      <div class="board" id="board"></div>
+      <div class="float" id="float"></div>
+    </section>
+
+    <footer class="tools">
+      <button id="btnUndo" class="tool"><span>↩️</span>되돌리기</button>
+      <button id="btnHint" class="tool"><span>💡</span>힌트</button>
+      <button id="btnExtra" class="tool"><span>➕</span>빈 통</button>
+      <button id="btnReset" class="tool"><span>🔄</span>처음부터</button>
+    </footer>
+
+    <div id="clear" class="clear" hidden>
+      <div class="card">
+        <div class="stamp">정리 완료</div>
+        <div class="stars" id="clearStars">★★★</div>
+        <p id="clearText"></p>
+        <p class="mom-line" id="clearNag"></p>
+        <button id="btnNext" class="big">다음 냉장고 →</button>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
